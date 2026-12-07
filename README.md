@@ -55,7 +55,7 @@ The additional memory module closely matched the specifications of the original 
 
 <img src="./images/06-memory-installed.webp" width="450" alt="Existing memory module and available SODIMM slot">
 
-*Original 8 GB memory module and available SODIMM slot.*
+*New 8 GB Micron DDR4-3200 SODIMM installed in the previously unoccupied memory slot.*
 
 4. Disconnected and removed the degraded battery.
 5. Installed the additional 8 GB memory module.
