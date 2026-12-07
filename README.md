@@ -19,7 +19,7 @@ While I considered purchasing a newer laptop, I realized I had an older HP lapto
 
 The existing battery provided approximately 45 minutes of runtime and eventually began triggering an HP BIOS battery warning (Error 601).
 
-<img src="./01-battery-warning.webp" width="450" alt="HP BIOS battery warning">
+<img src="./images/01-battery-warning.webp" width="450" alt="HP BIOS battery warning">
 
 *HP BIOS battery warning (Error 601).*
 
@@ -32,7 +32,7 @@ After reviewing the existing hardware specifications, I purchased the following 
 - Micron 8 GB DDR4-3200 SODIMM (MTA4ATF1G64HZ-3G2E2)
 - HT03XL replacement lithium-ion battery (11.55 V, 41.7 Wh rated capacity)
 
-<img src="./02-new-memory.webp" width="350" alt="Micron 8 GB DDR4 memory module"> <img src="./03-new-battery.webp" width="350" alt="HT03XL replacement battery">
+<img src="./images/02-new-memory.webp" width="350" alt="Micron 8 GB DDR4 memory module"> <img src="./images/03-new-battery.webp" width="350" alt="HT03XL replacement battery">
 
 *Additional memory module and replacement battery.*
 
@@ -43,17 +43,17 @@ The additional memory module closely matched the specifications of the original 
 1. Powered down the laptop and disconnected external power.
 2. Removed the bottom chassis cover.
 
-<img src="./04-chassis-disassembly.webp" width="450" alt="Laptop chassis disassembly">
+<img src="./images/04-chassis-disassembly.webp" width="450" alt="Laptop chassis disassembly">
 
 *Removal of the bottom chassis screws.*
 
 3. Inspected the internal components and available memory slot.
 
-<img src="./05-original-internals.webp" width="450" alt="Original internal hardware">
+<img src="./images/05-original-internals.webp" width="450" alt="Original internal hardware">
 
 *Original internal hardware configuration.*
 
-<img src="./06-memory-installed.webp" width="450" alt="Existing memory module and available SODIMM slot">
+<img src="./images/06-memory-installed.webp" width="450" alt="Existing memory module and available SODIMM slot">
 
 *Original 8 GB memory module and available SODIMM slot.*
 
@@ -61,13 +61,13 @@ The additional memory module closely matched the specifications of the original 
 5. Installed the additional 8 GB memory module.
 6. Installed and connected the replacement battery.
 
-<img src="./07-battery-installed.webp" width="450" alt="Replacement battery installed">
+<img src="./images/07-battery-installed.webp" width="450" alt="Replacement battery installed">
 
 *Replacement HT03XL battery installed.*
 
 7. Reassembled the laptop and successfully booted into Windows.
 
-<img src="./08-successful-boot.webp" width="450" alt="Successful Windows 11 boot">
+<img src="./images/08-successful-boot.webp" width="450" alt="Successful Windows 11 boot">
 
 *Successful system boot following hardware installation.*
 
@@ -88,7 +88,7 @@ powercfg /batteryreport
 | Occupied memory slots | 1 of 2 | 2 of 2 |
 | Reported full charge capacity | 26,981 mWh | 43,243 mWh |
 
-<img src="./09-memory-verification.webp" width="700" alt="Windows Task Manager confirming 16 GB DDR4 memory">
+<img src="./images/09-memory-verification.webp" width="700" alt="Windows Task Manager confirming 16 GB DDR4 memory">
 
 *Windows Task Manager confirming 16 GB of DDR4 memory operating at 3200 MT/s, with both SODIMM slots occupied.*
 
